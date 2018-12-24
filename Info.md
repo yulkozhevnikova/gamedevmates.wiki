@@ -13,7 +13,7 @@ In case of creating user's own project, he/she becomes the main developer and ca
 The app is in the development stage, but a technical description contains information about what is done by now.
 
 
-## Technical description
+## Technical description (user's scenario)
 
 The app has the main page, in which user can see the list of existing projects, which lead to the page about them with information about required vacancies and login of the creator. 
 
