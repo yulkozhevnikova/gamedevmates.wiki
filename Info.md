@@ -10,6 +10,9 @@ In case of joining a certain project, which has been already created by other us
 
 In case of creating user's own project, he/she becomes the main developer and can determine what other skills are needed (and other requirements for a future team).
 
+The app is in the development stage, but a technical description contains information about what is done by now.
+
+
 ## Technical description
 
 The app has the main page, in which user can see the list of existing projects, which lead to the page about them with information about required vacancies and login of the creator. 
@@ -18,14 +21,14 @@ The app has the main page, in which user can see the list of existing projects, 
 
 **Registered users**  - lead to a list of users' logins, and by clicking on them user gets the info about their specialization, experience and profile picture. There is also a button for registration and search console by nickname (login) or name.
 
-**Search console** - allows to find a project, which is in need of users' specialization.
+**Search console** - allows finding a project, which is in need of users' specialization.
 
 
 ## Our databases:
 
 **Users** database - consists of id, photo, login, name, specialization, game.dev.experience.
 
-**Room information ** - consists of  id, room_name (name of the project), positions_required, admin_name.
+**Room information** - consists of id, room_name (name of the project), positions_required, admin_name.
 
 
 
